@@ -1,0 +1,58 @@
+amulet_040 
+	Hunter's Mark
+	The Warlord's Crest
+amulet_041
+	Ire
+amulet_043
+	Spirit of Repose
+amulet_045
+	Plainswalker's Legend
+amulet_050
+	Lorethal's Honor
+amulet_061
+	Soranith's Amulet
+amulet_063
+	The Lich's Heart
+amulet_064
+	Eye of the Temptest
+amulet_relentless
+	Relentless Amulet
+
+ring_043
+	Frostheim's Claw
+ring_044
+	Frostheim's Binding
+ring_045
+	Outrider's Signet
+	Naster's Insight
+ring_051
+	Soranith's Silver Ring
+ring_052
+	Spirit of Rest
+ring_053
+	Spirit of Unrest
+ring_055
+	Wind of Calamity
+ring_056
+	Queen's Husk
+	Wind of Recovery
+ring_057
+	Wind of Omens
+ring_061
+	Soranith's Gold Ring
+ring_063
+	Keh's Rulership
+ring_064
+	Keh's Might
+ring_065
+	Stoutgrip
+ring_066
+	Dwarven Mythril Ring of Sight
+ring_067
+	Rahvan's Fist
+ring_glitterdelve_signet
+	Glitterdelve Signet
+Ring_bloodsoaked
+	bloodsoaked
+ring_cinbri_focusing
+	Cinbri Focusing Ring
